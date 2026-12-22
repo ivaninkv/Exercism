@@ -1,2 +1,2 @@
-proc twoFer*(name = ""): string =
-  "One for " & (if name == "": "you" else: name) & ", one for me."
+proc twoFer*(name = "you"): string =
+  "One for " & name & ", one for me."
